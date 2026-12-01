@@ -1,13 +1,11 @@
 ## Hi there, My name is Geethanjali!!👋
 
 
+Backend Engineer | Applied AI | Agentic Systems
+<h3>👩‍💻 About me</h3>
+I build backend systems and AI-powered applications that solve real-world problems. My experience spans Python backend development, LLM integrations, multi-agent orchestration, RAG pipelines, and production deployments. Currently working as an Internal Forward Deployed Engineer at C5i, where I build enterprise AI applications, develop agentic workflows, and contribute to production systems used across the organisation. I enjoy working at the intersection of backend engineering and applied AI - understanding complex problems, designing systems, and taking solutions from an idea to production.
 
-<h3>👩‍💻 About me:</h3>
 
-I’m a curious techie passionate about building and experimenting with **AI/ML** projects. Currently trying to grow my skills as a **full-stack developer** with the **MERN stack**.
-When I am not experimenting with new models or prototypes, you’ll usually find me sharpening my **problem-solving skills** on **LeetCode**, mostly in **Java**.  
-
-I enjoy turning ideas into **real, working prototypes** and continuously pushing myself to **learn, improve, and build better every day**.
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=geethss&label=Profile%20views&color=0e75b6&style=flat" alt="geethss" /> </p>
 
